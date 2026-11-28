@@ -53,6 +53,8 @@ As outlined in the project subject, there are 3 main sections:
 Notes:
 * All files and function names are namespaced with an **`ft_`** prefix, which stands for **Forty Two**.
 * All source files are located in the root directory and strictly follow the **42 Norm (Norminette)**.
+* Inside all functions are DESCRIPTION and RETURNED VALUE of that function.
+* Inside some of the function are commented int main() function that can be use directly to test that specific funtion.
 
 ### How does it work?
 
@@ -61,7 +63,7 @@ The goal is to compile all the `.c` source files into a static library called **
 To build the library, clone this repository, `cd` into the directory, and run `make`:
 
 ```bash
-git clone https://github.com<your-github-username>/libft.git
+git clone https://github.com/eldysahagun/libft.git
 cd libft
 make
 ```
@@ -112,17 +114,17 @@ Now run your program:
 
 ### How do I test it?
 
-To verify edge cases, memory leaks, and Norm compliance, you can use popular 42 community testers such as [Francinette](https://github.comxicodomingues/francinette), [libftTester](https://github.comTripouille/libftTester), or [libft-unit-test](https://github.comalelievr/libft-unit-test).
+To verify edge cases, memory leaks, and Norm compliance, you can use popular 42 community testers such as [Francinette](https://github.com/xicodomingues/francinette), [libftTester](https://github.com/Tripouille/libftTester), or [libft-unit-test](https://github.com/alelievr/libft-unit-test).
 
 #### Using Tripouille's `libftTester`
 1. Clone this repository and enter the folder:
    ```bash
-   git clone https://github.com<your-github-username>/libft.git
+   git clone https://github.com/eldysahagun/libft.git
    cd libft
    ```
 2. Clone the tester inside your `libft` folder and run it:
    ```bash
-   git clone https://github.comTripouille/libftTester.git
+   git clone https://github.com/Tripouille/libftTester.git
    cd libftTester
    make m
    ```
