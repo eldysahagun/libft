@@ -12,7 +12,7 @@ My implementation of some of the Standard C Library functions including addition
 * [Resources & AI Usage](#resources--ai-usage)
 
 ### What is libft?
-**Libft** is an individual project at [42 Firenze](https://42firenze.it) that requires us to re-create standard C library functions, including additional utility and linked-list functions that can be used later to build a personal library for the rest of the cursus.
+**Libft** is an individual project at [42 Firenze](https://42firenze.it) that requires us to re-create standard C library functions, including additional utility and linked-list functions that can be used later to build a personal library for the rest of the cursus. Compiling this repository produces **`libft.a`**, a static C library. Because standard C libraries are often restricted in future 42 projects, building a reliable, Norminette-compliant personal library is essential. This **`libft.a`** static library will serve as a core toolkit throughout the rest of the 42 cursus.
 
 Disclaimer: *Reinventing the wheel is bad, 42 makes us do this just so we can have a deeper understanding of data structures, memory management, and basic algorithms. At 42 we're not allowed to use most standard libraries on our projects, so we have to keep growing this library with our own functions as we go farther in the program.*
 
@@ -60,6 +60,9 @@ Notes:
 ### How does it work?
 
 The goal is to compile all the `.c` source files into a static library called **`libft.a`** so it can be linked in future 42 projects.
+
+### Prerequisite
+* A C compiler (`cc`, `gcc`, or `clang`)
 
 To build the library, clone this repository, `cd` into the directory, and run `make`:
 
@@ -140,4 +143,5 @@ paco
 
 * **Man Pages:** Linux manual pages (`man 3 atoi`, `man 3 calloc`, `man 3 bzero`, etc.) were used to match standard return values and edge-case behaviors.
 * **42 Intranet:** Official Libft subject PDF and Norminette v4 documentation.
+* **Testing Frameworks:** Verified edge cases against *Francinette*, *libftTester* (Tripouille), and *libft-unit-test*.
 * **AI Usage:** AI tools were used to review edge cases (such as integer overflow handling in `ft_calloc` and negative limits in `ft_itoa`) and to structure this README. All C source code was written and debugged manually in accordance with 42 rules.
