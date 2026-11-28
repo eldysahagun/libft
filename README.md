@@ -53,8 +53,9 @@ As outlined in the project subject, there are 3 main sections:
 Notes:
 * All files and function names are namespaced with an **`ft_`** prefix, which stands for **Forty Two**.
 * All source files are located in the root directory and strictly follow the **42 Norm (Norminette)**.
-* Inside all functions are DESCRIPTION and RETURNED VALUE of that function.
-* Inside some of the function are commented int main() function that can be use directly to test that specific funtion.
+* Every function file includes comments detailing its **DESCRIPTION** and **RETURN VALUE**.
+* Several function files also include a commented-out `int main(void)` that can be uncommented to test that specific function directly.
+
 
 ### How does it work?
 
