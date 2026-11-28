@@ -12,7 +12,7 @@ My implementation of some of the Standard C Library functions including addition
 * [Resources & AI Usage](#resources--ai-usage)
 
 ### What is libft?
-**Libft** is an individual project at [42 Firenze](https://42firenze.it) that requires us to re-create standard C library functions, including additional utility and linked-list functions that can be used later to build a personal library for the rest of the cursus. Compiling this repository produces **`libft.a`**, a static C library. Because standard C libraries are often restricted in future 42 projects, building a reliable, Norminette-compliant personal library is essential. This **`libft.a`** static library will serve as a core toolkit throughout the rest of the 42 cursus.
+**Libft** is an individual project at [42 Firenze](https://42firenze.it) that requires us to re-create standard C library functions, including additional utility and linked-list functions. Compiling this repository produces **`libft.a`**, a static C library. Because standard C libraries are often restricted in future 42 projects, building a reliable, Norminette-compliant personal library is essential. This **`libft.a`** static library will serve as a core toolkit throughout the rest of the 42 cursus.
 
 Disclaimer: *Reinventing the wheel is bad, 42 makes us do this just so we can have a deeper understanding of data structures, memory management, and basic algorithms. At 42 we're not allowed to use most standard libraries on our projects, so we have to keep growing this library with our own functions as we go farther in the program.*
 
